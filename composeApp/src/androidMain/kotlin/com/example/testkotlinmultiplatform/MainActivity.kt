@@ -87,6 +87,8 @@ class MainActivity : ComponentActivity() {
     }
 
     companion object {
+        // TODO: Consider using dependency injection or Application class instead of global context
+        // This pattern works but is not ideal for testability and separation of concerns
         lateinit var appContext: Context
     }
 }

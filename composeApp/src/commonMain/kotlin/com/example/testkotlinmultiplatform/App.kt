@@ -1,11 +1,9 @@
 package com.example.testkotlinmultiplatform
 
-// Icons will be added later when we have proper icon support
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.layout.safeContentPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
@@ -230,7 +228,6 @@ fun MicrophoneScreen() {
     var audioData by remember { mutableStateOf<ByteArray?>(null) }
     var transcription by remember { mutableStateOf("") }
     var isProcessing by remember { mutableStateOf(false) }
-    var recordingTime by remember { mutableStateOf(0) }
     val scope = rememberCoroutineScope()
 
     Column(
